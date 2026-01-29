@@ -1,0 +1,19 @@
+{
+  "name": "card-input-test",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start:appium": "appium --base-path /wd/hub"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "appium": "^2.19.0",
+    "appium-xcuitest-driver": "^9.10.5",
+    "webdriverio": "^9.23.2"
+  }
+}
